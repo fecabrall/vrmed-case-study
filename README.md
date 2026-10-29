@@ -28,30 +28,30 @@ Para solucionar esse desafio, concebemos uma plataforma que combina:
 
 ## 🖼️ Demonstração e Mídias em Evento (FIAP NEXT)
 
-A plataforma foi submetida a testes práticos e bancas avaliadoras durante o evento **FIAP NEXT**, permitindo que visitantes, profissionais de saúde e acadêmicos experimentassem a solução em desktop e via Meta Quest 3.
+A plataforma foi submetida a rigorosos testes práticos e bancas avaliadoras de alto nível durante o festival de tecnologia e inovação **FIAP NEXT**, permitindo que acadêmicos, líderes de tecnologia em saúde e visitantes experimentassem a solução em desktop e via Meta Quest 3.
 
 <div align="center">
-  <img src="assets/fiap-next-team.jpg" alt="Equipe VRMed no FIAP NEXT" width="850px" style="border-radius: 8px;" />
-  <p><em>Equipe de desenvolvimento e mentoria do projeto VRMed durante o festival FIAP NEXT.</em></p>
+  <img src="assets/fiap-next-team.jpg" alt="Equipe VRMed no FIAP NEXT com Gustavo Guanabara e Penegui" width="850px" style="border-radius: 8px;" />
+  <p><em>Equipe de desenvolvimento e mentoria do projeto VRMed durante o festival FIAP NEXT, prestigiada e avaliada pelos influenciadores de tecnologia <strong>Gustavo Guanabara</strong> e <strong>Penegui</strong>.</em></p>
 </div>
 
 <br/>
 
-### Galeria de Demonstração e Apresentação Pública
+### Galeria de Demonstração e Validação Institucional
 
 | Imersão com Meta Quest 3 | Estande Nº 5 VRMED — Modelo 3D Crânio |
 | :---: | :---: |
 | <img src="assets/vr-experience-quest3.jpg" width="400px" style="border-radius: 8px;" alt="Experiência VR Quest 3" /> | <img src="assets/demo-stand-skull-3d.jpg" width="400px" style="border-radius: 8px;" alt="Estande VRMed e crânio 3D" /> |
-| *Usuário explorando estruturas anatômicas em VR imersivo.* | *Estande oficial com visualização 3D e estação de VR.* |
+| *Usuário explorando estruturas anatômicas em VR imersivo, com testes práticos no Estande Nº 5 elogiados por **Gustavo Guanabara** e **Penegui**.* | *Estande oficial Nº 5 com estação interativa de Realidade Virtual e visualização volumétrica 3D.* |
 
-| Apresentação para Banca Avaliadora | Demonstração Clínica a Profissionais de Saúde |
+| Avaliação Acadêmica de Alto Nível | Demonstração Técnica & Validação Clínica |
 | :---: | :---: |
-| <img src="assets/demo-presentation-evaluator.jpg" width="400px" style="border-radius: 8px;" alt="Apresentação para banca" /> | <img src="assets/demo-unimed-presentation.jpg" width="400px" style="border-radius: 8px;" alt="Demonstração Unimed" /> |
-| *Apresentação do fluxo de tutoria e planos de corte para avaliador.* | *Demonstração técnica da aplicação para representante da Unimed.* |
+| <img src="assets/demo-presentation-evaluator.jpg" width="400px" style="border-radius: 8px;" alt="Apresentação para Wagner Sanchez e John Paul Lima" /> | <img src="assets/demo-unimed-presentation.jpg" width="400px" style="border-radius: 8px;" alt="Demonstração para Adalton Ramos (Unimed)" /> |
+| *Apresentação do fluxo de tutoria e planos de corte anatômico avaliada por **Wagner Sanchez** (PhD e liderança acadêmica da FIAP) e **John Paul Lima**.* | *Demonstração técnica da aplicação e validação clínica conduzida diretamente para **Adalton Ramos** (Head Tech da Unimed).* |
 
 <div align="center">
   <img src="assets/demo-showcase-1.jpg" alt="Demonstração do VRMed" width="600px" style="border-radius: 8px;" />
-  <p><em>Sessão de testes práticos com o público utilizando o headset e visualizador integrado.</em></p>
+  <p><em>Sessão de testes práticos no Estande Nº 5 com o público e especialistas utilizando o headset Meta Quest 3 e o visualizador integrado.</em></p>
 </div>
 
 ### Demonstrações em Vídeo
